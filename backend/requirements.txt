@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+opencv-python
+asyncio
+aiohttp
+redis
+psycopg2-binary
+SQLAlchemy
+geoalchemy2
+websockets
